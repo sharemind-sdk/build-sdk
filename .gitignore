@@ -69,3 +69,6 @@
 /b/
 /build/
 /qtcreator-build/
+
+# IDE:
+/.idea/

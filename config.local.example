@@ -76,6 +76,16 @@ INCLUDE("${CMAKE_CURRENT_SOURCE_DIR}/profiles/common.cmake" REQUIRED)
 #       # Add some more arguments to CMake:
 #       Thing_addFromOverride("${name}" "${ARGN}"
 #                             CMAKE_ARGS "-DSHAREMIND_RELEASE_BUILD=TRUE")
+#     ELSEIF("${name}" STREQUAL "mod_shared3p_emu")
+#       # Build mod-shared3p-emu from the respective subdirectory from protocols.git.
+#       Thing_resetArgs("${ARGN}" GIT_REPOSITORY "${SHAREMIND_REPOSITORIES_ROOT}/protocols.git" args)
+#       Thing_addFromOverride("${name}" "${args}"
+#                             SOURCE_SUBDIR "mod-shared3p-emu")
+#     ELSEIF("${name}" STREQUAL "libemulator_protocols")
+#       # Build libemulator_protocols from the respective subdirectory from protocols.git.
+#       Thing_resetArgs("${ARGN}" GIT_REPOSITORY "${SHAREMIND_REPOSITORIES_ROOT}/protocols.git" args)
+#       Thing_addFromOverride("${name}" "${args}"
+#                             SOURCE_SUBDIR "libs/libemulator-protocols")
 #     ELSE()
 #       Thing_addFromOverride("${name}" "${ARGN}")
 #     ENDIF()
