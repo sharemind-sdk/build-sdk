@@ -182,10 +182,6 @@ SharemindAddRepository(mod_executionprofiler
   DEPENDS cheaders cmake-helpers libexecutionprofiler module-apis
   GIT_REPOSITORY "${SHAREMIND_REPOSITORIES_ROOT}/mod_executionprofiler.git")
 
-SharemindAddRepository(emulator
-  DEPENDS cmake-helpers cxxheaders libaccesscontrolprocessfacility libconfiguration libfmodapi libmodapicxx libprocessfacility librandom libvm
-  GIT_REPOSITORY "${SHAREMIND_REPOSITORIES_ROOT}/emulator.git")
-
 SharemindAddRepository(sbdump
   DEPENDS cheaders cmake-helpers cxxheaders libexecutable libvmi loghard
   GIT_REPOSITORY "${SHAREMIND_REPOSITORIES_ROOT}/sbdump.git")
