@@ -2,8 +2,6 @@
 
 ## Quick start guide
 
-### Debian Bullseye
-
 Install the dependencies:
 
 ```bash
@@ -15,7 +13,7 @@ Build Sharemind SDK:
 ```bash
 git clone https://github.com/sharemind-sdk/build-sdk.git
 cd build-sdk
-echo 'INCLUDE("${CMAKE_CURRENT_SOURCE_DIR}/profiles/DebianBullseye.cmake" REQUIRED)' > config.local
+cp config.local.example config.local
 mkdir b
 cd b
 cmake ..

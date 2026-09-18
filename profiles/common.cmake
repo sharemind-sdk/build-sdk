@@ -29,3 +29,5 @@ MACRO(SharemindAddRepository name)
 ENDMACRO()
 
 INCLUDE("${SHAREMIND_PROJECTFILE}")
+
+LIST(REMOVE_ITEM Thing_SKIP exprtk)

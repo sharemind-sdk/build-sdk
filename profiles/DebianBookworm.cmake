@@ -18,7 +18,7 @@
 #
 
 #
-# To build on Debian Buster with this profile you need to "apt-get install" at
+# To build on Debian Bookworm with this profile you need to "apt-get install" at
 # least the following dependencies:
 #
 #   bison cmake doxygen flex g++ gcc git libboost-dev libboost-filesystem-dev
@@ -26,5 +26,3 @@
 #   libcrypto++-dev libhdf5-dev libhiredis-dev libmpfr-dev m4 make
 
 INCLUDE("${CMAKE_CURRENT_SOURCE_DIR}/profiles/common.cmake" REQUIRED)
-
-LIST(REMOVE_ITEM Thing_SKIP exprtk)

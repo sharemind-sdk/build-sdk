@@ -18,15 +18,11 @@
 #
 
 #
-# To build on Debian Jessie with this profile you need to "apt-get install" at
+# To build on Debian Trixie with this profile you need to "apt-get install" at
 # least the following dependencies:
 #
-#   cmake git make gcc g++ libbz2-dev libmpfr-dev libcrypto++-dev libbison-dev
-#   flex libhdf5-dev libboost-filesystem-dev libboost-iostreams-dev
-#   libboost-program-options-dev libboost-system-dev libboost-thread-dev
-#   help2man doxygen
-#
+#   bison cmake doxygen flex g++ gcc git libboost-dev libboost-filesystem-dev
+#   libboost-iostreams-dev libboost-program-options-dev libboost-system-dev
+#   libcrypto++-dev libhdf5-dev libhiredis-dev libmpfr-dev m4 make
 
 INCLUDE("${CMAKE_CURRENT_SOURCE_DIR}/profiles/common.cmake" REQUIRED)
-
-LIST(REMOVE_ITEM Thing_SKIP exprtk libsortnetwork)
